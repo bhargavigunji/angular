@@ -1,0 +1,49 @@
+<p>directives works!</p>
+<div>
+    <button class="btn btn-primary m-5">BLUE</button>
+</div>
+
+<div class="row">
+    <div class="col-12 m-3">
+        <b>Example of *ngIf vs if()</b>
+
+    </div>
+</div>
+
+<div class="row text-center">
+    <div class="col-4">
+        <input type="checkbox" (click)="onClick()"> terms and conditions
+        <div *ngIf="isChecked">
+        <input type="submit">
+        </div>
+
+    </div>
+
+
+    <div class="col-4">
+        <input type="text" value="Bhargavi" *ngIf="isInput">
+        <button class="btn btn-primary m-2" (click)="show()">show</button>
+        <button class="btn btn-danger m-2" (click)="hide()">Hide</button>
+    </div>
+
+    <div class="col-4">
+        <input type="text" class="m-2" [(ngModel)]="input1">
+        <input type="text" class="m-2" [(ngModel)]="input2">
+        <div *ngIf="input1===input2"><p>Both Values are equal</p></div>
+        <div *ngIf="input1!==input2"><p >Both Values are not equal</p></div>
+    </div>
+
+
+
+</div>
+
+
+
+<div class="row text-center">
+    <div class="col-4">
+        <input type="checkbox" (click)="onClick()"> terms and conditions
+    
+     @if(isChecked){
+       <input type="submit">    
+    }</div>
+</div>

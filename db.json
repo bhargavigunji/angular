@@ -1,0 +1,28 @@
+{
+  "Users": [
+    {
+      "id": 1,
+      "name": "Bhar",
+      "username": "bharg",
+      "email": "bg@gmail.com"
+    },
+    {
+      "id": 2,
+      "name": "gunji",
+      "username": "bharghjj",
+      "email": "bg39@gmail.com"
+    },
+    {
+      "id": 3,
+      "name": "BharGunji",
+      "username": "bhargavi",
+      "email": "bharg@gmail.com"
+    },
+    {
+      "name": "bg",
+      "username": "bg",
+      "email": "bg@gmail.com",
+      "id": 4
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<p>crud works!</p>
+<div class="container">
+    <h2 class="text-center m-4">crud operations with json server</h2>
+    <table class="table table-success table-stripped">
+        <thead>
+            <tr>
+            <th>ID</th>
+            <th>name</th>
+            <th>username</th>
+            <th>email</th>
+            <th>Update</th>
+            <th>View</th>
+            <th>Delete</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let data of apiData">
+                <td>{{data.id}}</td>
+                <td>{{data.name}}</td>
+                <td>{{data.username}}</td>
+                <td>{{data.email}}</td>
+                <td><button class="btn btn-warning btn-sm m-1" (click)="onUpdate(data.id)">Update</button></td>
+                <td><button class="btn btn btn-secondary btn-sm m-1">View</button></td>
+                <td><button class="btn btn btn-danger btn-sm m-1">Delete</button></td>
+            </tr>
+        </tbody>
+    </table>
+    <button class="btn btn-info m-2" (click)="addNewUser()">Add new user</button>
+</div>

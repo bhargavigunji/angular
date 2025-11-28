@@ -1,0 +1,44 @@
+<p>directive-ng-switch works!</p>
+<div>
+    <h2>This is *ngSwitch vs switch</h2>
+</div>
+
+<div class="row text-center">
+<div class="col-12">
+    <button class="btn btn-success m-2" (click)="set(1)">1st Grade</button>
+    <button class="btn btn-primary m-2" (click)="set(2)">2nd Grade</button>
+    <button class="btn btn-warning m-2" (click)="set(3)">3rd Grade</button>
+</div>
+
+<div [ngSwitch]="grade">
+    <div *ngSwitchCase="1">Congratulations on your outstanding acheivement -1st grade</div>
+    <div *ngSwitchCase="2">Congratulations on your acheivement -2nd grade</div>
+    <div *ngSwitchCase="3">Congratulations on your acheivement -3rd grade</div>
+    <div *ngSwitchDefault>No record found...</div>
+
+</div>
+
+</div>
+
+<div class="col-12">
+    <button class="btn btn-success m-2" (click)="set(1)">1st Grade</button>
+    <button class="btn btn-primary m-2" (click)="set(2)">2nd Grade</button>
+    <button class="btn btn-warning m-2" (click)="set(3)">3rd Grade</button>
+</div>
+
+<div>
+    @switch(grade){
+        @case(1){
+            Congratulations on your outstanding acheivement -1st grade
+        }
+        @case(2){
+            Congratulations on your acheivement -2nd grade
+        }
+        @case(3){
+            Congratulations on your acheivement -3rd grade
+        }
+        @default{
+            No result found..
+        }
+    }
+</div>

@@ -1,0 +1,26 @@
+<p>data-binding works!</p>
+<h1>Welcome, This is DataBinding</h1>
+
+<p> this is Interpolation</p>
+<h2>{{name}}</h2>
+<h2>{{department}}</h2>
+
+<p>this is Property Binding</p>
+<input type="text" name="" id="" [value]="department">
+<br>
+<br>
+<p> This is Event Binding</p>
+<button (click)="onSave()"> Save </button>
+<br>
+<br>
+<select (change)="onChange()">
+    <option value ="Country"> Country</option>
+    <option value="India">India</option>
+    <option value="USA">USA</option>
+    <option value="Germany">Germany</option>
+</select>
+<br>
+<br>
+<P>This is two way data binding (ng module)</P>
+<input type="text" [(ngModel)]="random">
+<p>{{random}}</p>

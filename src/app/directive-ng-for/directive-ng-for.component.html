@@ -1,0 +1,82 @@
+<p>directive-ng-for works!</p>
+
+<div class="row text-center">
+    <h3>Example for *ngFor vs for</h3>
+</div>
+
+<div class="row text-center">
+    <div class="col-4">
+        <select name="" id="" class="p-2">
+            <option *ngFor="let emp of employees">{{emp.empName}}</option>
+        </select>
+
+    </div>
+
+
+
+    <div class="col-4">
+        <table class="table table-boardered">
+            <thead>
+                <tr>
+                <th>Name</th>
+                <th>Number</th>
+                <th>Email</th>
+                <th>Department</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let emp of employees">
+                    <td>{{emp.empName}}</td>
+                    <td>{{emp.empNum}}</td>
+                    <td>{{emp.empEmail}}</td>
+                    <td>{{emp.empDept}}</td>
+
+                </tr>
+
+            </tbody>
+            
+        </table>
+
+        
+    </div>
+
+
+
+    <div class="col-4">
+        <ul *ngFor="let emp of employees">
+            <li>{{emp.empName}}</li>
+        </ul>
+
+    </div>
+
+</div>
+
+
+
+<div *ngFor="let emp of employees ">
+    {{emp.empEmail}}
+</div>
+
+
+
+<button *ngFor="let emp of employees" class="btn btn-primary m-2">
+    {{emp.empDept}}
+
+</button>
+
+
+<select>
+    @for (emp of employees;track emp; ){
+        <option>{{emp.empName}}</option>
+    }
+</select>
+
+
+
+<div>
+@for(emp of employees;track emp;){
+    <button>
+        {{emp.empDept}}
+    </button>
+}
+</div>

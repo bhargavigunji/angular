@@ -1,0 +1,24 @@
+<p>attribute-directive works!</p>
+<div class="row text-center">
+
+    <div class="col-4">
+        <h3 [ngClass]="textColor">example of ngClass</h3>
+        <!-- we can use class instead of ngClass-->
+        <button class="btn btn-success m-2" (click)="changeColor('text-success')">Green</button>
+        <button class="btn btn-danger m-2" (click)="changeColor('text-danger')">Red</button>
+
+    </div>
+
+    <div class="col-4">
+        <h3 [ngClass]="isTextGreen ? 'text-success' :'text-danger' ">second example of ngClass</h3>
+        <input type="checkbox" [(ngModel)]="isTextGreen">change color
+    </div>
+
+    <div class="col-4">
+        <h3 [ngClass]="userClass">Third example of ngClass</h3>
+        <input type="text" [(ngModel)]="userClass">
+    </div>
+
+</div>
+
+

@@ -1,0 +1,26 @@
+<p>profile works!</p>
+<div class="m-3">
+
+    <!--sharing business logic-->
+    @if(isEligible){
+        <h4 class="text-success"> You are eligible for premium subscription</h4>
+    }@else{
+        <h4 class="text-danger"> You are not eligible for premium subscription</h4>
+    }
+
+    <!--2. sharing common data-->
+    <ul>
+        <li>Id : {{dummyData.id}}</li>
+        <li>Id : {{dummyData.name}}</li>
+        <li>Id : {{dummyData.username}}</li>
+        <li>Id : {{dummyData.email}}</li>
+    </ul>
+
+    <!--interaction with API-->
+    <ul *ngFor="let data of apiData" >
+        <li>Id : {{data.id}}</li>
+        <li>Id : {{data.name}}</li>
+        <li>Id : {{data.username}}</li>
+        <li>Id : {{data.email}}</li>
+    </ul>
+</div>
